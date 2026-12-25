@@ -37,14 +37,14 @@ The match runs on the host's PC. If the host's game closes, the others wait too,
 
 ## How to play
 - **Gather** in the five zones, **craft** the missing parts at the bench, **fit** them to the wreck. Only two
-  seats still work. Two of you sit down, each confirms the other, and you hold out for a 60-second countdown.
+  seats still work. Two of you sit down, each confirms the other, and you hold out for a 30-second countdown.
 - **Watch your oxygen and food.** Creatures, vents, heat and storms wear you down. If you pass out you wake at the wreck a
   minute later without what you carried. None of that can kill you.
-- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. After 45 minutes without a kill
-  it can kill once, and then the 45 minutes start again.
-- **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for 3 minutes, or
+- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. After 15 minutes without a kill
+  it can kill once, and then the 15 minutes start again.
+- **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for a minute, or
   by crafting a gun. It has one shot. The game never tells you whether you were right about the pod.
-- The final storm comes after 100 minutes.
+- The clock counts down from 35 minutes to the final storm. Most matches take 10 to 25 minutes.
 
 | Key | Does | Key | Does |
 |---|---|---|---|
