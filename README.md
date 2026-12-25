@@ -6,7 +6,7 @@ want to rebuild it and leave. The third was infected in the crash, and only that
 **[Download the game](https://github.com/SoulTQ8/two-seats-game/releases/latest/download/Two-Seats-windows.zip)** (53 MB, 64-bit Windows)
 
 ## Start it
-1. Unzip the whole folder anywhere and open `Two Seats.exe`. There is nothing to install.
+1. Unzip the whole folder anywhere and open `Two Seats.exe`. There is nothing to install. Keep `Two Seats.pck` beside it.
 2. Windows may say "Windows protected your PC", because the program isn't signed. Choose **More info**, then **Run anyway**.
 3. Your graphics need to support Vulkan, which most PCs from the last eight years do. If the game runs slowly, pick Medium or
    Low in Settings.
