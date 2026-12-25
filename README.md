@@ -25,7 +25,8 @@ On the same home network as the host you can skip the address: their name is alr
 **If you are hosting**
 1. Choose *Host a match*, then type your name and a password. Don't use a password you use anywhere else: it isn't encrypted
    on its way.
-2. If Windows asks, allow Two Seats through the firewall, including on public networks.
+2. If Windows asks, allow Two Seats through the firewall, including on public networks. It asks again for every new version,
+   because that is a new folder. If you press Cancel, friends can't get in.
 3. Send your friends the password and the address in your lobby. It is your home internet address, so send it privately and don't
    post it.
 
@@ -37,14 +38,17 @@ The match runs on the host's PC. If the host's game closes, the others wait too,
 
 ## How to play
 - **Gather** in the five zones, **craft** the missing parts at the bench, **fit** them to the wreck. Only two
-  seats still work. Two of you sit down, each confirms the other, and you hold out for a 30-second countdown.
-- **Watch your oxygen and food.** Creatures, vents, heat and storms wear you down. If you pass out you wake at the wreck a
-  minute later without what you carried. None of that can kill you.
-- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. After 15 minutes without a kill
-  it can kill once, and then the 15 minutes start again.
-- **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for a minute, or
+  seats still work. Two of you sit down, each confirms the other, and you hold out for a 20-second countdown.
+- **Watch your health, oxygen and food.** Creatures and vents take health, storms and bad air take oxygen, heat takes food. If any
+  of them runs out you pass out, and wake at the wreck a minute later without what you carried. None of that can kill you.
+- **Health comes back by itself** once nothing has hit you for 5 seconds.
+- **Your tool kills creatures.** A skitter takes 2 swings and a brute takes 7. Step back when one rears up and it misses. Another
+  one digs itself out about a minute later.
+- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. After 6 minutes without a kill
+  it can kill once, and then the 6 minutes start again.
+- **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for 40 seconds, or
   by crafting a gun. It has one shot. The game never tells you whether you were right about the pod.
-- The clock counts down from 35 minutes to the final storm. Most matches take 10 to 25 minutes.
+- The clock counts down from 15 minutes to the final storm. If the ship is still there, the alien wins.
 
 | Key | Does | Key | Does |
 |---|---|---|---|
