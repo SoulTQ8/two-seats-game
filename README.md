@@ -3,7 +3,7 @@
 A survival and deception game for exactly three friends, on Windows. Your ship breaks up over an alien planet. Two of you
 want to rebuild it and leave. The third was infected in the crash, and only that player knows.
 
-**[Download the game](https://github.com/SoulTQ8/two-seats-game/releases/latest/download/Two-Seats-windows.zip)** (59 MB, 64-bit Windows)
+**[Download the game](https://github.com/SoulTQ8/two-seats-game/releases/latest/download/Two-Seats-windows.zip)** (60 MB, 64-bit Windows)
 
 ## Start it
 1. Unzip the whole folder anywhere and open `Two Seats.exe`. There is nothing to install. Keep `Two Seats.pck` beside it.
@@ -11,14 +11,16 @@ want to rebuild it and leave. The third was infected in the crash, and only that
 3. Your graphics need to support Vulkan, which most PCs from the last eight years do. If the game runs slowly, pick Medium or
    Low in Settings.
 
+## Try it alone first
+Choose *Practise with two bots* in the main menu. It is a whole match on your own PC, a good way to learn before you play with friends.
+
 ## Play together
 You need three players with the same version. The game has no voice chat, so use your own call.
 
 **If you are joining**
-1. Type your name in the main menu and choose *Join a match*.
-2. The first time, choose *Type an address instead*. Ask the host for the address on their screen, and for the password.
-3. The game remembers the address. Next time, pick the host's name from the list and type the password. If the name doesn't show
-   up, the host's address has changed, so ask for the new one.
+1. Copy the whole message the host sent you.
+2. Type your name in the main menu, choose *Join a match*, then *Paste the invite*. That's all.
+3. Without the message, pick the host's name from the list and type the password, or choose *Type an address instead*.
 
 On the same home network as the host you can skip the address: their name is already in the list.
 
@@ -27,8 +29,8 @@ On the same home network as the host you can skip the address: their name is alr
    on its way.
 2. If Windows asks, allow Two Seats through the firewall, including on public networks. It asks again for every new version,
    because that is a new folder. If you press Cancel, friends can't get in.
-3. Send your friends the password and the address in your lobby. It is your home internet address, so send it privately and don't
-   post it.
+3. In the lobby, press *Copy the invite* and send it to your two friends. It holds your home internet address and the password, so
+   send it privately and don't post it.
 
 **If a friend can't get in**, the host's router didn't open. Either open UDP ports 24565 and 24566 to the host's PC, or all three
 install the same virtual LAN, such as Tailscale, ZeroTier or Radmin VPN, and type the address it shows for the host's PC.
@@ -37,6 +39,7 @@ If someone drops, the match pauses for up to 5 minutes. Their game goes back in 
 The match runs on the host's PC. If the host's game closes, the others wait too, and the host can rejoin the same way.
 
 ## How to play
+- **Follow the marker.** It always points at something useful to do next, and the plate under the clock says what. Settings can turn it off.
 - **Gather** in the five zones, **craft** the missing parts at the bench, **fit** them to the wreck. Only two
   seats still work. Two of you sit down, each confirms the other, and you hold out for a 20-second countdown.
 - **Watch your health, oxygen and food.** Creatures and vents take health, storms and bad air take oxygen, heat takes food. If any
@@ -58,6 +61,7 @@ The match runs on the host's PC. If the host's game closes, the others wait too,
 | E | Use, gather, repair | Z X C V | Wave, point, cheer, shrug |
 | Click | Swing the tool or shoot | G | Accuse someone at the wreck |
 | Tab | What the ship still needs | | |
+| Space | Jump | | |
 | 1, 2 | Tool, gun | Esc | Menu and settings |
 
 ## Settings
