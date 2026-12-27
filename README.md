@@ -3,7 +3,7 @@
 A survival and deception game for exactly three friends, on Windows. Your ship breaks up over an alien planet. Two of you
 want to rebuild it and leave. The third was infected in the crash, and only that player knows.
 
-**[Download the game](https://github.com/SoulTQ8/two-seats-game/releases/latest/download/Two-Seats-windows.zip)** (53 MB, 64-bit Windows)
+**[Download the game](https://github.com/SoulTQ8/two-seats-game/releases/latest/download/Two-Seats-windows.zip)** (59 MB, 64-bit Windows)
 
 ## Start it
 1. Unzip the whole folder anywhere and open `Two Seats.exe`. There is nothing to install. Keep `Two Seats.pck` beside it.
@@ -33,7 +33,7 @@ On the same home network as the host you can skip the address: their name is alr
 **If a friend can't get in**, the host's router didn't open. Either open UDP ports 24565 and 24566 to the host's PC, or all three
 install the same virtual LAN, such as Tailscale, ZeroTier or Radmin VPN, and type the address it shows for the host's PC.
 
-If someone drops, the match pauses for up to 5 minutes. They choose *Rejoin the match you left* and get the same role back.
+If someone drops, the match pauses for up to 5 minutes. Their game goes back in by itself; if it can't, they choose *Rejoin the match you left* and get the same role back.
 The match runs on the host's PC. If the host's game closes, the others wait too, and the host can rejoin the same way.
 
 ## How to play
@@ -48,13 +48,16 @@ The match runs on the host's PC. If the host's game closes, the others wait too,
   it can kill once, and then the 6 minutes start again.
 - **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for 40 seconds, or
   by crafting a gun. It has one shot. The game never tells you whether you were right about the pod.
+- **On your call**, if you pass out or die, don't say what happened. The others have to find out.
 - The clock counts down from 15 minutes to the final storm. If the ship is still there, the alien wins.
+- When it is over, choose *Play again* to start another match with the same three. Who is infected is drawn again.
 
 | Key | Does | Key | Does |
 |---|---|---|---|
 | W A S D, mouse | Move and look | Q | Ping |
 | E | Use, gather, repair | Z X C V | Wave, point, cheer, shrug |
 | Click | Swing the tool or shoot | G | Accuse someone at the wreck |
+| Tab | What the ship still needs | | |
 | 1, 2 | Tool, gun | Esc | Menu and settings |
 
 ## Settings
