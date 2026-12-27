@@ -47,8 +47,8 @@ The match runs on the host's PC. If the host's game closes, the others wait too,
 - **Health comes back by itself** once nothing has hit you for 5 seconds.
 - **Your tool kills creatures.** A skitter takes 2 swings and a brute takes 7. Step back when one rears up and it misses. Another
   one digs itself out about a minute later.
-- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. After 6 minutes without a kill
-  it can kill once, and then the 6 minutes start again.
+- **The infected player** can fake repairs, spoil refills, black out the wreck and lure creatures. Its energy takes 8 minutes to fill,
+  and then it can kill once. A 15-minute match has time for one kill.
 - **Stop the alien** by accusing someone at the wreck, where a yes from the third player locks them in a pod outside for 40 seconds, or
   by crafting a gun. It has one shot. The game never tells you whether you were right about the pod.
 - **On your call**, if you pass out or die, don't say what happened. The others have to find out.
